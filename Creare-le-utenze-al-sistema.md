@@ -1,4 +1,3 @@
-# Creare le utenze al sistema
 
 Per creare le utenze al sistema fornire all'amministratore un **file di testo** con i cognomi e i nomi degli alunni.
 
