@@ -7,6 +7,6 @@ per cambiare la password personale a causa di un  [bug](https://bugs.debian.org/
 5. il prompt dei comandi è ora cambiato in `utente@server:~$` ...
 6. digitare il comando `labsis-cambio-password` dare invio e seguire le istruzioni.
 7. digitare il comando  `exit` 
-
+8. ora avete cambiato la password !!
 
 Il sistema pretende password "robuste" un po' noioso ma di moda !!
