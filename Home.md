@@ -1,4 +1,4 @@
-# Welcome to the LAB SISTEMI DRBL  wiki!
+# Welcome to the LAB SISTEMI / DRBL  wiki!
 
 ***
 
